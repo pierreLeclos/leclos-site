@@ -3,21 +3,105 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coach sportif à domicile à Cannes, villa ou yacht | Le Clos</title>
-<meta name="description" content="Votre coach sportif à domicile à Cannes, en villa ou sur un yacht, avec la méthode et l'exigence du Clos. Entretien offert avec Pierre, sur demande.">
+<title>Coach sportif à domicile à Cannes, Le Cannet, Mougins | Le Clos</title>
+<meta name="description" content="Coach sportif à domicile à Cannes, au Cannet, à Mougins et à Vallauris : séances d'une heure, tout le matériel apporté, coachs certifiés Le Clos.">
 <link rel="canonical" href="https://www.leclos-cannes.fr/coach-personnel-cannes" />
 
 <!-- Données structurées -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Coach personnel à Cannes",
-  "serviceType": "Coaching sportif personnel",
-  "description": "Coach personnel et coach sportif à domicile à Cannes : au studio Le Clos, à domicile, en villa ou sur un yacht. Coachs qualifiés et certifiés Le Clos. Entretien offert avant toute séance.",
-  "url": "https://www.leclos-cannes.fr/coach-personnel-cannes",
-  "areaServed": { "@type": "City", "name": "Cannes" },
-  "provider": { "@id": "https://www.leclos-cannes.fr/#business" }
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Coach sportif à domicile à Cannes",
+      "serviceType": "Coaching sportif à domicile",
+      "description": "Séances de coaching sportif d'une heure à domicile à Cannes, au Cannet, à Mougins et à Vallauris, avec tout le matériel apporté par le coach : renforcement musculaire, mobilité, cardio, étirements, préparation physique. Coachs certifiés Le Clos. Tarif sur demande.",
+      "url": "https://www.leclos-cannes.fr/coach-personnel-cannes",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Cannes"
+        },
+        {
+          "@type": "City",
+          "name": "Le Cannet"
+        },
+        {
+          "@type": "City",
+          "name": "Mougins"
+        },
+        {
+          "@type": "City",
+          "name": "Vallauris"
+        }
+      ],
+      "provider": {
+        "@id": "https://www.leclos-cannes.fr/#business"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Dans quels quartiers vous déplacez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "À Cannes : centre-ville, Croisette, la Californie, Palm Beach, la Croix-des-Gardes et Super-Cannes. Également au Cannet, à Mougins et à Vallauris."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quel matériel apportez-vous ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tout ce dont votre séance a besoin : élastiques et bandes élastiques, kettlebells, haltères, disques et poids, tapis. Vous n'avez rien à prévoir, sinon un peu d'espace, dans votre salon, sur votre terrasse ou dans votre jardin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que peut-on travailler à domicile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le renforcement musculaire, la mobilité, le cardio, les étirements et la préparation physique, selon votre objectif : perte de poids, remise en forme, prise de muscle ou préparation à un sport."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À quelles heures se déroulent les séances ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les horaires se fixent avec vous, selon votre emploi du temps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qui vient chez moi ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Karina, coach certifiée Le Clos. Elle suit aussi les clientes qui préfèrent une coach femme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on alterner le domicile et le studio ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Vous pouvez vous entraîner chez vous certains jours et au studio, 27 rue Jean Jaurès, les autres, avec le même suivi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte une séance à domicile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le tarif est donné sur demande, selon la distance depuis le studio. Annulation gratuite jusqu'à 24 heures avant la séance."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 
@@ -32,7 +116,7 @@
 
 <!-- Open Graph / partage social -->
 <meta property="og:title" content="Coach sportif à domicile à Cannes · Le Clos">
-<meta property="og:description" content="Au studio, à domicile, en villa ou sur un yacht : un coach personnel certifié Le Clos, avec la même exigence partout.">
+<meta property="og:description" content="À Cannes, au Cannet, à Mougins et à Vallauris : votre coach vient chez vous avec tout le matériel.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Le Clos">
 <meta property="og:locale" content="fr_FR">
@@ -231,7 +315,10 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
 .foot-legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 /* ============ RESPONSIVE ============ */
+.objectif{padding-top:40px;margin-top:40px;border-top:1px solid var(--trait)}
+.objectif h3{font-family:var(--serif-corps);font-weight:500;font-size:clamp(25px,3vw,32px);line-height:1.2;color:var(--creme);margin-bottom:16px}
 @media(max-width:880px){
+  .objectif{padding-top:30px;margin-top:30px}
   body{font-size:18px}
   nav{padding:18px 22px}
   nav.scrolled{padding:14px 22px}
@@ -260,7 +347,7 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   <div class="hero-page-content">
     <div class="hero-tag">Cannes · Sur rendez-vous</div>
     <h1>Votre coach sportif à domicile à Cannes,<br><em>ou au studio.</em></h1>
-    <p class="hero-page-sub">Au studio, à domicile, en villa ou sur votre yacht : un accompagnement Le Clos, avec la même exigence partout.</p>
+    <p class="hero-page-sub">À Cannes, au Cannet, à Mougins et à Vallauris : votre coach vient chez vous, avec tout le matériel.</p>
     <a href="/#reserver" class="btn-or">Réserver un entretien</a>
   </div>
 </header>
@@ -270,17 +357,55 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   <div class="wrap">
     <span class="eyebrow">Le Clos · Cannes</span>
     <div class="sep"></div>
-    <p>Trouver un coach personnel à Cannes, c'est souvent composer avec un agenda plein ou une disponibilité limitée à un seul lieu. Le Clos fonctionne différemment : l'équipe s'organise autour de votre agenda et de votre adresse, au studio comme à domicile.</p>
+    <p>Le coaching à domicile, c'est la méthode du Clos sans le trajet. Votre coach arrive à l'heure convenue, installe le matériel, et vous vous entraînez une heure chez vous, dans votre salon, sur votre terrasse ou dans votre jardin.</p>
   </div>
 </section>
 
-<!-- ===== DISPONIBILITÉ ===== -->
+<!-- ===== DÉROULÉ ===== -->
 <section class="section alt">
   <div class="wrap reveal">
-    <span class="eyebrow">La disponibilité</span>
-    <h2>Toujours un coach disponible</h2>
-    <p>Même en haute saison, l'équipe du Clos s'organise autour de votre agenda. Studio, résidence, villa ou yacht : indiquez-nous vos disponibilités, nous vous proposons une solution.</p>
-    <p>C'est cette souplesse qui distingue un accompagnement personnel véritablement pensé pour une clientèle exigeante.</p>
+    <span class="eyebrow">Comment cela se passe</span>
+    <h2>Une heure chez vous, rien à préparer</h2>
+    <p><strong>1. L'entretien.</strong> Vous échangez d'abord avec Pierre, au studio ou par téléphone : votre objectif, vos contraintes, votre adresse et les horaires qui vous conviennent.</p>
+    <p><strong>2. La séance.</strong> Votre coach vient chez vous avec le matériel. Chaque exercice est expliqué, corrigé et adapté à votre corps et à l'espace disponible.</p>
+    <p><strong>3. Le suivi.</strong> Le programme évolue séance après séance. Vous pouvez aussi alterner avec des séances au studio, 27 rue Jean Jaurès.</p>
+  </div>
+</section>
+
+<!-- ===== CE QUE L'ON TRAVAILLE ===== -->
+<section class="section">
+  <div class="wrap reveal">
+    <span class="eyebrow">Les séances</span>
+    <h2>Ce que l'on travaille à domicile</h2>
+    <p>Le renforcement musculaire, la mobilité, le cardio, les étirements et la préparation physique. La séance se construit selon votre objectif : perte de poids, remise en forme, prise de muscle ou préparation à un sport.</p>
+  </div>
+</section>
+
+<!-- ===== MATÉRIEL ===== -->
+<section class="section alt">
+  <div class="wrap reveal">
+    <span class="eyebrow">Le matériel</span>
+    <h2>Tout le matériel, apporté par votre coach</h2>
+    <p>Élastiques et bandes élastiques, kettlebells, haltères, disques et poids, tapis : votre coach apporte ce dont votre séance a besoin. Vous n'avez rien à acheter.</p>
+  </div>
+</section>
+
+<!-- ===== ZONE ===== -->
+<section class="section">
+  <div class="wrap reveal">
+    <span class="eyebrow">Où nous nous déplaçons</span>
+    <h2>Cannes, Le Cannet, Mougins, Vallauris</h2>
+    <p>À Cannes : centre-ville, Croisette, la Californie, Palm Beach, la Croix-des-Gardes et Super-Cannes. Également au Cannet, à Mougins et à Vallauris.</p>
+    <p>Les horaires se fixent avec vous, selon votre emploi du temps. Pour une villa louée pour la saison ou à bord d'un yacht, découvrez <a href="/coaching-yacht-villa-cannes" style="color:var(--or)">le coaching en villa et sur yacht</a>.</p>
+  </div>
+</section>
+
+<!-- ===== KARINA ===== -->
+<section class="section alt">
+  <div class="wrap reveal">
+    <span class="eyebrow">Votre coach</span>
+    <h2>Karina vient chez vous</h2>
+    <p>À domicile, vos séances se font avec Karina, coach certifiée Le Clos. Au studio comme chez vous, elle suit aussi les clientes qui préfèrent une coach femme.</p>
   </div>
 </section>
 
@@ -288,7 +413,7 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
 <section class="garanties">
   <div class="wrap reveal">
     <span class="eyebrow">Le standard Le Clos</span>
-    <h2>La même exigence, partout à Cannes</h2>
+    <h2>La même exigence qu'au studio</h2>
     <div class="garanties-grid">
       <div class="garantie-card">
         <h3>Qualifications officielles</h3>
@@ -299,8 +424,8 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
         <p>Au-delà de la qualification, chaque coach réussit des tests internes exigeants, conduits par Pierre, avant d'intervenir sous le nom du Clos.</p>
       </div>
       <div class="garantie-card">
-        <h3>Service complet</h3>
-        <p>Ponctualité, matériel, serviettes, eau : un accompagnement complet, sans rien à préparer de votre côté.</p>
+        <h3>Ponctualité</h3>
+        <p>Votre coach arrive à l'heure, installe le matériel et le reprend en partant.</p>
       </div>
       <div class="garantie-card">
         <h3>La précision du préparateur physique</h3>
@@ -310,14 +435,12 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   </div>
 </section>
 
-<!-- ===== PARTOUT À CANNES ===== -->
+<!-- ===== TARIF ===== -->
 <section class="section">
   <div class="wrap reveal">
-    <span class="eyebrow">Studio, domicile, villa, yacht</span>
-    <h2>Votre coach personnel, à votre adresse</h2>
-    <p>Le studio du Clos, en plein cœur de Cannes, reste le lieu de référence pour un accompagnement dans le calme et la confidentialité. Mais pour une clientèle en déplacement, en résidence secondaire ou à bord, l'accompagnement se déplace avec vous.</p>
-    <p>À domicile, en villa ou sur votre yacht, votre coach sportif garde la même méthode : un entretien initial, un programme construit sur mesure, et un suivi rigoureux séance après séance.</p>
-    <p>Vous souhaitez être accompagnée par une femme ? Karina accompagne les clientes qui le préfèrent, au studio comme à domicile.</p>
+    <span class="eyebrow">Le tarif</span>
+    <h2>Sur demande, selon la distance</h2>
+    <p>Le tarif d'une séance à domicile dépend de la distance depuis le studio. Indiquez votre adresse lors de votre demande : nous vous répondons le jour même. Annulation gratuite jusqu'à 24 heures avant la séance.</p>
   </div>
 </section>
 
@@ -326,7 +449,7 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   <div class="wrap reveal">
     <span class="eyebrow">Votre première visite</span>
     <h2>Tout commence par un entretien avec Pierre</h2>
-    <p>Fondateur du Clos, Pierre vous reçoit au studio autour d'un thé ou d'un café, ou échange avec vous par téléphone si vous n'êtes pas encore à Cannes. Nous parlons de vos objectifs, de vos contraintes et du lieu qui vous convient. Offert, sans engagement.</p>
+    <p>Fondateur du Clos, Pierre vous reçoit au studio autour d'un thé ou d'un café, ou échange avec vous par téléphone. Nous parlons de vos objectifs, de vos contraintes et de l'organisation des séances chez vous. Offert, sans engagement.</p>
     <div class="liens-inline">
       <a href="/#reserver" class="btn-or">Réserver un entretien</a>
       <a href="/tarifs-coaching-cannes" class="btn-ligne">Voir les tarifs</a>
@@ -334,10 +457,46 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   </div>
 </section>
 
-<!-- ===== LE BILAN ===== -->
+<!-- ===== FAQ ===== -->
 <section class="section">
   <div class="wrap reveal">
-    <span class="eyebrow">En option</span>
+    <span class="eyebrow">Avant de commencer</span>
+    <h2>Vos questions</h2>
+    <div class="objectif">
+      <h3>Dans quels quartiers vous déplacez-vous ?</h3>
+      <p>À Cannes : centre-ville, Croisette, la Californie, Palm Beach, la Croix-des-Gardes et Super-Cannes. Également au Cannet, à Mougins et à Vallauris.</p>
+    </div>
+    <div class="objectif">
+      <h3>Quel matériel apportez-vous ?</h3>
+      <p>Tout ce dont votre séance a besoin : élastiques et bandes élastiques, kettlebells, haltères, disques et poids, tapis. Vous n'avez rien à prévoir, sinon un peu d'espace, dans votre salon, sur votre terrasse ou dans votre jardin.</p>
+    </div>
+    <div class="objectif">
+      <h3>Que peut-on travailler à domicile ?</h3>
+      <p>Le renforcement musculaire, la mobilité, le cardio, les étirements et la préparation physique, selon votre objectif : perte de poids, remise en forme, prise de muscle ou préparation à un sport.</p>
+    </div>
+    <div class="objectif">
+      <h3>À quelles heures se déroulent les séances ?</h3>
+      <p>Les horaires se fixent avec vous, selon votre emploi du temps.</p>
+    </div>
+    <div class="objectif">
+      <h3>Qui vient chez moi ?</h3>
+      <p>Karina, coach certifiée Le Clos. Elle suit aussi les clientes qui préfèrent une coach femme.</p>
+    </div>
+    <div class="objectif">
+      <h3>Peut-on alterner le domicile et le studio ?</h3>
+      <p>Oui. Vous pouvez vous entraîner chez vous certains jours et au studio, 27 rue Jean Jaurès, les autres, avec le même suivi.</p>
+    </div>
+    <div class="objectif">
+      <h3>Combien coûte une séance à domicile ?</h3>
+      <p>Le tarif est donné sur demande, selon la distance depuis le studio. Annulation gratuite jusqu'à 24 heures avant la séance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LE BILAN ===== -->
+<section class="section alt">
+  <div class="wrap reveal">
+    <span class="eyebrow">En option, au studio</span>
     <h2>Une lecture exacte de votre corps</h2>
     <p>Composition, répartition droite-gauche, posture, repères cardiovasculaires : une lecture complète de votre corps, expliquée par Pierre et remise dans un dossier personnel. Optionnelle, 89 €.</p>
     <p style="margin-top:30px"><a href="/analyse-corporelle-cannes" class="btn-ligne">Découvrir l'analyse corporelle</a></p>
@@ -389,7 +548,7 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   <div class="wrap reveal">
     <span class="eyebrow">Votre première visite</span>
     <h2>Réservez votre entretien</h2>
-    <p>Indiquez vos disponibilités et le lieu souhaité : nous revenons vers vous le jour même.</p>
+    <p>Indiquez votre adresse et vos disponibilités : nous vous répondons le jour même.</p>
     <a href="/#reserver" class="btn-or">Réserver un entretien</a>
   </div>
 </section>
