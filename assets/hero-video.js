@@ -36,7 +36,8 @@
     enPause = !enPause;
     if (enPause) v.pause(); else v.play().catch(function () {});
     btn.setAttribute('aria-pressed', String(enPause));
-    btn.setAttribute('aria-label', enPause ? 'Relancer la vidéo' : 'Mettre la vidéo en pause');
+    var en = /^en/i.test(document.documentElement.lang);
+    btn.setAttribute('aria-label', enPause ? (en ? 'Play the video' : 'Relancer la vidéo') : (en ? 'Pause the video' : 'Mettre la vidéo en pause'));
     btn.querySelector('.i-pause').style.display = enPause ? 'none' : '';
     btn.querySelector('.i-play').style.display = enPause ? '' : 'none';
   });
