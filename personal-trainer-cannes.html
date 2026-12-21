@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Personal Trainer &amp; Private Gym in Cannes — Le Clos</title>
+<link rel="preload" as="image" href="assets/hero-desktop.webp" type="image/webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-mobile.webp" type="image/webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
 <meta name="description" content="English-speaking personal trainer and private gym in central Cannes, by appointment. From €55, no membership. Home, villa, hotel or yacht on request.">
 <link rel="canonical" href="https://www.leclos-cannes.fr/personal-trainer-cannes" />
 <link rel="alternate" hreflang="fr" href="https://www.leclos-cannes.fr/" />
@@ -253,15 +255,33 @@ nav.scrolled{
 }
 .hero-page-bg{
   position:absolute;inset:0;z-index:0;
-  background:#000 center/cover no-repeat;
-  background-image:linear-gradient(rgba(10,10,10,0.74),rgba(10,10,10,0.9)),url("assets/hero.jpg");
-  filter:saturate(0.85);
-  transform:scale(1.05);
+  background:#0A0A0A center 30%/cover no-repeat;
+  background-image:url("assets/hero-desktop.webp");
 }
-.hero-page-bg::after{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(ellipse at 50% 35%,transparent 30%,rgba(10,10,10,0.55) 100%);
+@media (max-aspect-ratio:1/1){.hero-page-bg{background-image:url("assets/hero-mobile.webp")}}
+.hero-video{
+  /* 1 px plus petit que la photo d'attente : la vidéo ne devient jamais l'élément mesuré par Google (LCP) */
+  position:absolute;inset:1px;z-index:0;width:calc(100% - 2px);height:calc(100% - 2px);
+  object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity 1.2s ease;pointer-events:none;
 }
+.hero-video.on{opacity:1}
+.hero-voile{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 45%,rgba(10,10,10,var(--voile-centre,0.66)) 0%,rgba(10,10,10,var(--voile-bord,0.40)) 100%),
+    linear-gradient(rgba(10,10,10,0.35),rgba(10,10,10,0) 30%,rgba(10,10,10,0) 70%,rgba(10,10,10,0.55));
+}
+.hero-pause{
+  position:absolute;right:20px;bottom:20px;z-index:3;
+  width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--trait);background:rgba(10,10,10,0.45);color:var(--or);
+  display:none;align-items:center;justify-content:center;cursor:pointer;
+}
+.hero-pause.on{display:flex}
+.hero-pause svg{width:14px;height:14px;fill:currentColor}
+@media (max-width:880px){.hero-pause{right:14px;bottom:14px}}
+@media (prefers-reduced-motion: reduce){.hero-video{display:none}}
+.hero-page-content{text-shadow:0 1px 14px rgba(0,0,0,0.55)}
 .hero-page-content{position:relative;z-index:2;max-width:820px}
 .hero-page .hero-tag{
   font-family:var(--serif-titre);font-size:12px;letter-spacing:0.4em;
@@ -443,6 +463,13 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
 <!-- ===== HERO ===== -->
 <header class="hero-page" id="top">
   <div class="hero-page-bg"></div>
+  <video class="hero-video" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"
+         data-desktop="assets/hero-desktop.mp4" data-mobile="assets/hero-mobile.mp4"></video>
+  <div class="hero-voile"></div>
+  <button type="button" class="hero-pause" aria-label="Pause the video" aria-pressed="false">
+    <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>
+    <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true" style="display:none"><path d="M3 1l10 6-10 6z"/></svg>
+  </button>
   <div class="hero-page-content">
     <div class="hero-tag">Cannes · By appointment · In English</div>
     <h1>Private personal training<br><em>in Cannes.</em></h1>
@@ -747,5 +774,6 @@ const io=new IntersectionObserver((entries)=>{
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 <script src="/assets/reservation-mobile.js" defer></script>
+<script src="/assets/hero-video.js" defer></script>
 </body>
 </html>
