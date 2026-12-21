@@ -152,7 +152,8 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.leclos-cannes.fr/assets/og-image.jpg">
 
-<link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-desktop.webp" type="image/webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-mobile.webp" type="image/webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
@@ -257,14 +258,32 @@ nav.scrolled{
 }
 .hero-bg{
   position:absolute;inset:0;z-index:0;
-  background:#000 center/cover no-repeat;
-  background-image:linear-gradient(rgba(10,10,10,0.72),rgba(10,10,10,0.88)),url("assets/hero.jpg");
-  filter:saturate(0.85);
+  background:#0A0A0A center 30%/cover no-repeat;
+  background-image:url("assets/hero-desktop.webp");
 }
-.hero-bg::after{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(ellipse at 50% 35%,transparent 30%,rgba(10,10,10,0.55) 100%);
+@media (max-aspect-ratio:1/1){.hero-bg{background-image:url("assets/hero-mobile.webp")}}
+.hero-video{
+  position:absolute;inset:0;z-index:0;width:100%;height:100%;
+  object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity 1.2s ease;pointer-events:none;
 }
+.hero-video.on{opacity:1}
+.hero-voile{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 45%,rgba(10,10,10,var(--voile-centre,0.66)) 0%,rgba(10,10,10,var(--voile-bord,0.40)) 100%),
+    linear-gradient(rgba(10,10,10,0.35),rgba(10,10,10,0) 30%,rgba(10,10,10,0) 70%,rgba(10,10,10,0.55));
+}
+.hero-content{text-shadow:0 1px 14px rgba(0,0,0,0.55)}
+.hero-pause{
+  position:absolute;right:20px;bottom:20px;z-index:3;
+  width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--trait);background:rgba(10,10,10,0.45);color:var(--or);
+  display:none;align-items:center;justify-content:center;cursor:pointer;
+}
+.hero-pause.on{display:flex}
+.hero-pause svg{width:14px;height:14px;fill:currentColor}
+@media (max-width:880px){.hero-pause{right:14px;bottom:14px}}
+@media (prefers-reduced-motion: reduce){.hero-video{display:none}}
 .hero-content{position:relative;z-index:2;max-width:780px}
 .hero-logo{width:168px;height:auto;margin:0 auto 32px;display:block}
 .hero h1{
@@ -544,6 +563,13 @@ footer{padding:80px 0 48px;text-align:center;border-top:1px solid var(--trait)}
 <!-- ===== 1. PREMIER ÉCRAN ===== -->
 <header class="hero" id="top">
   <div class="hero-bg"></div>
+  <video class="hero-video" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"
+         data-desktop="assets/hero-desktop.mp4" data-mobile="assets/hero-mobile.mp4"></video>
+  <div class="hero-voile"></div>
+  <button type="button" class="hero-pause" aria-label="Mettre la vidéo en pause" aria-pressed="false">
+    <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>
+    <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true" style="display:none"><path d="M3 1l10 6-10 6z"/></svg>
+  </button>
   <div class="hero-content">
     <img src="assets/logo.png" alt="Le Clos · Cannes" class="hero-logo" width="560" height="644" fetchpriority="high">
     <h1>Coach sportif à Cannes</h1>
@@ -1002,5 +1028,6 @@ form.addEventListener('submit',async(ev)=>{
 });
 </script>
 <script src="/assets/reservation-mobile.js" defer></script>
+<script src="/assets/hero-video.js" defer></script>
 </body>
 </html>
