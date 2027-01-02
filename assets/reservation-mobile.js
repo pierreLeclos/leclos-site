@@ -101,7 +101,7 @@
     + '<div class="lc-champ"><label for="lcLieu">Where would you train?</label><select id="lcLieu" name="lieu">'
     + '<option value="" selected>Select</option>'
     + '<option value="Studio (27 rue Jean Jaures)">At the studio, central Cannes</option>'
-    + '<option value="Home">At my home</option><option value="Hotel">At my hotel</option>'
+    + '<option value="Home">At my home</option>'
     + '<option value="Villa">At a villa</option><option value="Yacht">On a yacht</option>'
     + '<option value="Not sure yet">Not sure yet</option></select></div>'
     + '</div>'
