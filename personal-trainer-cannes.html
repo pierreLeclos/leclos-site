@@ -6,7 +6,7 @@
 <title>Personal Trainer &amp; Private Gym in Cannes — Le Clos</title>
 <link rel="preload" as="image" href="assets/hero-desktop.webp" type="image/webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-mobile.webp" type="image/webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
-<meta name="description" content="English-speaking personal trainer and private gym in central Cannes, by appointment. From €55, no membership. Home, villa, hotel or yacht on request.">
+<meta name="description" content="English-speaking personal trainer and private gym in central Cannes, by appointment. From €55, no membership. Home, villa or yacht on request.">
 <link rel="canonical" href="https://www.leclos-cannes.fr/personal-trainer-cannes" />
 <link rel="alternate" hreflang="fr" href="https://www.leclos-cannes.fr/" />
 <link rel="alternate" hreflang="en" href="https://www.leclos-cannes.fr/personal-trainer-cannes" />
@@ -21,7 +21,7 @@
       "@type": "Service",
       "name": "Private personal training in Cannes",
       "serviceType": "Private personal training",
-      "description": "Private personal training in English in central Cannes, solo or with a partner, by appointment, with no membership. Sessions also at your home, villa, hotel or yacht, or outdoors. Tailored nutrition guide on request. Complimentary consultation before the first session.",
+      "description": "Private personal training in English in central Cannes, solo or with a partner, by appointment, with no membership. Sessions also at your home, villa or yacht, or outdoors. Tailored nutrition guide on request. Complimentary consultation before the first session.",
       "url": "https://www.leclos-cannes.fr/personal-trainer-cannes",
       "areaServed": [
         {
@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "Can we train at my hotel or outdoors?",
+          "name": "I am staying at a hotel. Where do we train?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Your coach can come to your hotel, your home, your villa or your yacht, or meet you outdoors, with all the equipment needed."
+            "text": "You train at the studio, a few minutes' walk from the Croisette. We do not hold sessions in hotels. If you have a villa, a residence or a yacht, your coach can come to you, or meet you outdoors, with all the equipment needed."
           }
         },
         {
@@ -446,16 +446,125 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   .liens .liens-grid{grid-template-columns:1fr;gap:18px}
   .wrap{padding:0 24px}
 }
+@media(min-width:881px){.lieux .lieux-grid{display:flex;flex-wrap:wrap;justify-content:center}.lieux .lieu-card{flex:0 1 calc((100% - 40px)/3)}}
+@media(max-width:880px){.lieux .lieu-card:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* ============ ACCES RAPIDE, MENU, RUBRIQUES ============ */
+html{scroll-padding-top:56px}
+.nav-menu{display:flex;gap:30px}
+.nav-menu a{font-family:var(--serif-titre);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--creme-doux);text-decoration:none;white-space:nowrap;padding:12px 0;border-bottom:1px solid transparent;transition:color .3s ease,border-color .3s ease}
+.nav-menu a:hover,.nav-menu a[aria-current]{color:var(--or-clair);border-color:var(--or)}
+.nav-bouton{display:none;font-family:var(--serif-titre);font-size:12px;letter-spacing:0.15em;text-transform:uppercase;color:var(--or);background:rgba(10,10,10,0.35);border:1px solid var(--trait);border-radius:2px;min-height:44px;padding:0 18px;cursor:pointer}
+.zones{padding:72px 32px;background:var(--noir)}
+.zones-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.zone{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4px;min-height:150px;padding:20px 14px;border:1px solid var(--trait);border-radius:3px;background:var(--noir-doux);text-decoration:none;transition:border-color .4s ease}
+.zone:hover{border-color:var(--or)}
+.zone-photo{grid-column:span 2;position:relative;overflow:hidden;height:340px;padding:0}
+.zone-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.zone-photo:hover img{transform:scale(1.03)}
+.zone-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,10,10,0) 35%,rgba(10,10,10,0.9))}
+.z-texte{position:absolute;left:0;right:0;bottom:22px;z-index:1;display:flex;flex-direction:column;gap:2px;padding:0 12px}
+.z-titre{font-size:26px;line-height:1.2;color:var(--creme)}
+.z-sous{font-size:17px;line-height:1.35;color:var(--creme-doux)}
+.zone-or{background:linear-gradient(135deg,var(--or-clair),var(--or));border-color:transparent}
+.zone-or .z-titre,.zone-or .z-sous{color:var(--noir)}
+.section.large{padding:96px 0}
+.section.large .wrap{max-width:960px}
+.equipe{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.fiche img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:3px;border:1px solid var(--trait)}
+.section .fiche h3{font-size:28px;margin:22px 0 0}
+.section .fiche .role{font-family:var(--serif-titre);font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--or);margin:4px 0 14px}
+.section .fiche p{font-size:20px;margin-bottom:14px}
+.section .note-equipe{margin:38px 0 0}
+.plus{margin-top:26px;border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+.plus summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:58px;padding:12px 0;font-size:20px;line-height:1.3;color:var(--or-clair)}
+.plus summary::-webkit-details-marker{display:none}
+.plus summary::after{content:"+";font-family:var(--serif-titre);color:var(--or);font-size:22px;flex-shrink:0;transition:transform .3s ease}
+.plus[open] summary::after{transform:rotate(45deg)}
+.plus[open]{padding-bottom:10px}
+.plus .tarif-notes,.plus .etapes{margin-top:6px}
+.galerie{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px max(32px,calc((100vw - 896px)/2)) 22px;scrollbar-width:thin;scrollbar-color:var(--or) transparent}
+.galerie img{flex:0 0 auto;width:300px;height:375px;object-fit:cover;border-radius:3px;border:1px solid var(--trait);scroll-snap-align:center}
+.galerie:focus-visible,.temoignages:focus-visible{outline:1px solid var(--or);outline-offset:4px}
+.tarifs-duo{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end}
+.section .apres-grille{margin:34px 0 0}
+.questions details p a{color:var(--or-clair)}
+.questions details p + p{margin-top:-8px}
+.section.large .liens-inline{margin-top:26px}
+@media(max-width:1160px){
+  .nav-bouton{display:block}
+  .nav-menu{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:6px 24px 18px;background:#0A0A0A;border-bottom:1px solid var(--trait);visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility .25s}
+  .nav-menu.ouvert{visibility:visible;opacity:1;transform:none}
+  .nav-menu a{font-size:14px;padding:15px 0;border-bottom:1px solid var(--trait)}
+  .nav-menu a:last-child{border-bottom:none}
+  nav.menu-ouvert{background:#0A0A0A}
+}
+@media(max-width:880px){
+  .zones{padding:28px 16px 40px}
+  .zones-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .zone-photo{grid-column:auto;height:210px}
+  .zone{min-height:104px;padding:14px 10px}
+  .zone-photo{padding:0}
+  .z-texte{bottom:14px}
+  .z-titre{font-size:22px}
+  .z-sous{font-size:16px}
+  .section.large{padding:60px 0}
+  .section.large h2{margin:14px 0 20px}
+  .section.large p{font-size:19px;line-height:1.55;margin-bottom:16px}
+  .equipe{grid-template-columns:1fr;gap:30px}
+  .fiche{display:grid;grid-template-columns:116px 1fr;gap:18px;align-items:start}
+  .section .fiche h3{font-size:24px;margin:0}
+  .section .fiche p{font-size:18px}
+  .tarifs-duo{grid-template-columns:1fr;gap:0}
+  .tarif-bloc{margin-top:28px}
+  .formule{padding:11px 0}
+  .galerie{padding:14px 24px 18px}
+  .galerie img{width:72vw;max-width:300px;height:auto;aspect-ratio:4/5}
+  .lieux .lieux-grid{margin-top:24px}
+  .avis{padding:60px 0}
+  .temoignages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:4px 24px 16px;margin-bottom:24px;scrollbar-width:thin;scrollbar-color:var(--or) transparent}
+  .temoignage{flex:0 0 84%;scroll-snap-align:center}
+  .questions{margin-top:20px}
+  .questions summary{padding:16px 0}
+  .liens{padding:50px 0}
+  .liens .liens-grid{gap:10px;grid-template-columns:1fr 1fr}
+  .lien-card{padding:18px 14px}
+  .lien-card .t{font-size:18px}
+  .cta-final{padding:64px 0}
+  footer{padding:50px 0 40px}
+}
+.hero-page{min-height:100vh;padding-bottom:calc(12vh + 40px)}
+.hero-pause{bottom:calc(12vh + 20px)}
+.zones{position:relative;z-index:3;margin-top:-12vh;padding-top:0;background:linear-gradient(rgba(10,10,10,0),var(--noir) 12vh)}
+.zone-photo:first-child img{object-position:50% 12%}
+.section.large h2{text-wrap:balance}
+.lc-book{scroll-margin-top:84px}
+.btn-or{text-align:center}
+.foot-legal{color:#A9A59C}
+.avis{border-top:1px solid var(--trait)}
+@media(max-width:880px){.hero-page{min-height:100svh;padding:100px 24px calc(11svh + 20px)}.hero-pause{bottom:calc(11svh + 12px)}.zones{margin-top:-11svh;padding-top:0}.section.large .lieu-card{padding:16px 12px}.section.large .lieu-card p{font-size:16px;line-height:1.35;margin:0}}
+@media(min-width:881px){.liens .liens-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:881px){.liens{padding:80px 0}.avis{padding:84px 20px}}
+@media (prefers-reduced-motion: reduce){.zone-photo img,.nav-menu,.plus summary::after{transition:none}}
 </style>
 </head>
 <body>
 
 <!-- ===== NAV ===== -->
-<nav id="nav">
-  <a href="/personal-trainer-cannes" class="nav-logo">LE <span>CLOS</span></a>
+<nav id="nav" aria-label="Main">
+  <a href="#top" class="nav-logo">LE <span>CLOS</span></a>
+  <div class="nav-menu" id="menu">
+    <a href="#coaches">Coaches</a>
+    <a href="#studio">Studio</a>
+    <a href="#rates">Rates</a>
+    <a href="#villa-yacht">Villa &amp; yacht</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#questions">Questions</a>
+  </div>
   <div class="nav-right">
     <a href="/" class="nav-lang" hreflang="fr">Français</a>
-    <a href="/#reserver" class="nav-cta">Book a consultation</a>
+    <a href="/#reserver" class="nav-cta">Book</a>
+    <button type="button" class="nav-bouton" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </nav>
 
@@ -470,7 +579,7 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
     <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true" style="display:none"><path d="M3 1l10 6-10 6z"/></svg>
   </button>
   <div class="hero-page-content">
-    <div class="hero-tag">Cannes · By appointment · In English</div>
+    <div class="hero-tag">Cannes · In English</div>
     <h1>Private personal training<br><em>in Cannes.</em></h1>
     <p class="hero-page-sub">Lose weight, build strength and muscle, feel better in your body. A dedicated coach, a private studio in central Cannes, and sessions built around your goals, solo or with a partner.</p>
     <div class="hero-actions">
@@ -485,60 +594,85 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   </div>
 </header>
 
+<!-- ===== QUICK ACCESS ===== -->
+<section class="zones" aria-label="Quick access">
+  <div class="zones-grid">
+    <a href="#coaches" class="zone zone-photo"><img src="assets/zone-coaches-400.webp" srcset="assets/zone-coaches-400.webp 400w, assets/zone-coaches.webp 640w" sizes="(max-width:880px) 46vw, 540px" alt="" width="400" height="500" loading="lazy" fetchpriority="low" decoding="async"><span class="z-texte"><span class="z-titre">The coaches</span><span class="z-sous">Pierre and his team</span></span></a>
+    <a href="#studio" class="zone zone-photo"><img src="assets/zone-studio-400.webp" srcset="assets/zone-studio-400.webp 400w, assets/zone-studio.webp 640w" sizes="(max-width:880px) 46vw, 540px" alt="" width="400" height="500" loading="lazy" fetchpriority="low" decoding="async"><span class="z-texte"><span class="z-titre">The studio</span><span class="z-sous">Private, central Cannes</span></span></a>
+    <a href="#rates" class="zone"><span class="z-titre">Rates</span><span class="z-sous">From €55, no membership</span></a>
+    <a href="#villa-yacht" class="zone"><span class="z-titre">Villa &amp; yacht</span><span class="z-sous">Your coach comes to you</span></a>
+    <a href="#reviews" class="zone"><span class="z-titre">Reviews</span><span class="z-sous">5.0 on Google</span></a>
+    <a href="/#reserver" class="zone zone-or"><span class="z-titre">Book</span><span class="z-sous">A consultation with Pierre</span></a>
+  </div>
+</section>
+
+<!-- ===== COACHES ===== -->
+<section class="section large" id="coaches">
+  <div class="wrap reveal">
+    <span class="eyebrow">The coaches</span>
+    <h2>Pierre Leblond and his team</h2>
+    <div class="equipe">
+      <article class="fiche">
+        <img src="assets/portrait-pierre.webp" alt="Pierre Leblond, founder of Le Clos and personal trainer in Cannes" width="640" height="800" loading="lazy" decoding="async">
+        <div>
+          <h3>Pierre Leblond</h3>
+          <p class="role">Founder</p>
+          <p>Pierre founded Le Clos after ten years as a personal trainer in Cannes. He is a strength and conditioning coach first: precise movement, a detailed knowledge of anatomy, and real attention to the person in front of him.</p>
+          <details class="plus"><summary>More about Pierre</summary>
+            <p>15 years of strength and conditioning, more than 20,000 private coaching sessions, and athletes prepared up to international level.</p>
+            <p>He has trained coaches for five years. Every coach at Le Clos works with his method.</p>
+            <p><a href="/pierre-leblond-personal-trainer-cannes">His background</a></p>
+          </details>
+        </div>
+      </article>
+      <article class="fiche">
+        <img src="assets/portrait-mathieu.webp" alt="Mathieu, personal trainer at Le Clos in Cannes" width="640" height="800" loading="lazy" decoding="async">
+        <div>
+          <h3>Mathieu</h3>
+          <p class="role">Coach</p>
+          <p>A former professional handball player, Mathieu then coached CrossFit in Montreal for a year and a half. He has been at Le Clos since it opened, and works on performance as much as on health and longevity.</p>
+        </div>
+      </article>
+    </div>
+    <p class="note-equipe">Would you prefer a female coach? Karina coaches clients who prefer it, at the studio and at home. The whole team coaches in English.</p>
+    <details class="plus"><summary>How our coaches are selected</summary>
+      <p>Every coach holds the official qualifications required to practise in France. Beyond their qualifications, each coach passes demanding internal tests led by Pierre before working under the Le Clos name.</p>
+      <p>Punctuality, equipment, towels and water: nothing for you to prepare, wherever the session is held.</p>
+    </details>
+  </div>
+</section>
+
 <!-- ===== THE STUDIO ===== -->
-<section class="section alt">
+<section class="section alt large" id="studio">
   <div class="wrap reveal">
     <span class="eyebrow">The studio</span>
     <h2>A private gym in Cannes, with your own coach</h2>
     <p>Le Clos is a private coaching studio at 27 rue Jean Jaurès, a few minutes' walk from the Croisette and rue d'Antibes. It is open by appointment only: no open gym floor, no crowd. For the hour of your session, your coach is entirely dedicated to you.</p>
-    <p>Every exercise is explained, corrected and adapted to your level, whether you are getting back into training or preparing for a competition. The whole team coaches in English. The front window is frosted: no one can see in from the street. Two private showers with heated towel rails and changing rooms are cleaned daily; towels and water are provided.</p>
-    <div class="photos">
-      <img src="assets/leclos-bag-poster-v2.jpg" alt="Equipment at Le Clos private coaching studio in Cannes" loading="lazy">
-      <img src="assets/leclos-mat-ball-v2.jpg" alt="Training area at Le Clos private studio in Cannes" loading="lazy">
-    </div>
   </div>
-</section>
-
-<!-- ===== FOUNDER ===== -->
-<section class="section">
-  <div class="wrap reveal">
-    <span class="eyebrow">The founder</span>
-    <h2>Pierre Leblond</h2>
-    <p>Pierre founded Le Clos after ten years as a personal trainer in Cannes. He is a strength and conditioning coach first: precise movement, a detailed knowledge of anatomy, and real attention to the person in front of him.</p>
-    <div class="chiffres">
-      <div class="chiffre"><div class="val">15 years</div><div class="lib">of strength and conditioning</div></div>
-      <div class="chiffre"><div class="val">20,000+</div><div class="lib">private coaching sessions</div></div>
-      <div class="chiffre"><div class="val">Elite level</div><div class="lib">athletes prepared up to international level</div></div>
-    </div>
-    <p>He has trained coaches for five years. Every coach at Le Clos works with his method.</p>
+  <div class="galerie" tabindex="0" role="region" aria-label="Photos of the studio">
+    <img src="assets/studio-2.webp" alt="Le Clos private studio in Cannes, with bench and dumbbells" width="600" height="750" loading="lazy" decoding="async">
+    <img src="assets/studio-1.webp" alt="Training area at Le Clos private studio in Cannes" width="600" height="750" loading="lazy" decoding="async">
+    <img src="assets/studio-3.webp" alt="Personal training session with Mathieu at Le Clos in Cannes" width="600" height="750" loading="lazy" decoding="async">
+    <img src="assets/studio-4.webp" alt="Le Clos towel and equipment in the private studio" width="600" height="750" loading="lazy" decoding="async">
+    <img src="assets/studio-5.webp" alt="Personal training session with Pierre at Le Clos in Cannes" width="600" height="750" loading="lazy" decoding="async">
+    <img src="assets/studio-6.webp" alt="Bench press at Le Clos private gym in Cannes" width="600" height="750" loading="lazy" decoding="async">
   </div>
-</section>
-
-<!-- ===== HOW IT STARTS ===== -->
-<section class="section alt">
-  <div class="wrap reveal">
-    <span class="eyebrow">How it starts</span>
-    <h2>A consultation with Pierre</h2>
-    <p>Pierre welcomes you at the studio over tea or coffee. We talk about your goals, your training history, your constraints and any pain or past injury. If you are not in Cannes yet, the consultation takes place by WhatsApp or phone. Complimentary, with no commitment, and a reply the same day.</p>
-    <p>Only in Cannes for a few days? Send us your dates and we can go straight to booking your sessions.</p>
-    <h3>Your first session</h3>
-    <p>Most often with Pierre, prepared from your consultation.</p>
-    <ol class="etapes">
-      <li class="etape"><span class="num">01</span><div><h4>We assess how you move</h4><p>Mobility, posture, core strength, stability and, if needed, a cardio test.</p></div></li>
-      <li class="etape"><span class="num">02</span><div><h4>We train at your level</h4><p>A real session, adjusted as we go. The aim is not to exhaust you, but to show you what your body can do.</p></div></li>
-      <li class="etape"><span class="num">03</span><div><h4>We review it together</h4><p>What we observed, your strengths, what to work on and the rhythm we suggest.</p></div></li>
-    </ol>
-    <p style="margin-top:30px">Your sessions then continue with Pierre or a coach from the team, with the same method.</p>
+  <div class="wrap">
+    <details class="plus"><summary>Privacy, showers and changing rooms</summary>
+      <p>The front window is frosted: no one can see in from the street. Two private showers with heated towel rails and changing rooms are cleaned daily; towels and water are provided.</p>
+      <p>Every exercise is explained, corrected and adapted to your level, whether you are getting back into training or preparing for a competition.</p>
+    </details>
   </div>
 </section>
 
 <!-- ===== RATES ===== -->
-<section class="section" id="rates">
+<section class="section large" id="rates">
   <div class="wrap reveal">
     <span class="eyebrow">Rates</span>
     <h2>By the session. No membership.</h2>
     <p>Each session lasts 60 minutes, with a tailored programme, equipment, towels and water included.</p>
 
+    <div class="tarifs-duo">
     <div class="tarif-bloc">
       <h3>Solo coaching</h3>
       <div class="formules">
@@ -560,13 +694,15 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
       </div>
     </div>
 
+    </div>
+    <details class="plus"><summary>First session, stays and cancellation</summary>
     <div class="tarif-notes">
-      <p><em>Consultation with Pierre: complimentary, with no commitment.</em></p>
       <p><em>First session:</em> if you then choose a regular rhythm, that rate applies from the first session. In solo, a first session that remains one-off is €70.</p>
       <p><em>Staying for a few weeks?</em> The same rates apply, based on the number of sessions you take each week.</p>
       <p><em>Home, villa, yacht:</em> on request, depending on the location.</p>
       <p><em>Cancellation</em> is free up to 24 hours before the session. After that, the session is due.</p>
     </div>
+    </details>
     <div class="liens-inline">
       <a href="/#reserver" class="btn-or">Book a private consultation</a>
     </div>
@@ -574,37 +710,29 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
 </section>
 
 <!-- ===== WHERE ===== -->
-<section class="section alt">
+<section class="section alt large" id="villa-yacht">
   <div class="wrap reveal">
     <span class="eyebrow">Wherever you need it</span>
     <h2>At the studio, or where you stay</h2>
     <div class="lieux">
       <div class="lieux-grid">
-        <div class="lieu-card"><div class="l-titre">Studio</div><p>Central Cannes, near the Croisette</p></div>
-        <div class="lieu-card"><div class="l-titre">Home</div><p>Your residence, at your convenience</p></div>
         <div class="lieu-card"><div class="l-titre">Villa</div><p>Discreet, private sessions on site</p></div>
         <div class="lieu-card"><div class="l-titre">Yacht</div><p>On board, for the length of your stay</p></div>
-        <div class="lieu-card"><div class="l-titre">Hotel</div><p>In your hotel's gym or in your suite</p></div>
+        <div class="lieu-card"><div class="l-titre">Home</div><p>Your residence, at your convenience</p></div>
         <div class="lieu-card"><div class="l-titre">Outdoors</div><p>On the beach, in a park, along the Croisette</p></div>
+        <div class="lieu-card"><div class="l-titre">Studio</div><p>Central Cannes, near the Croisette</p></div>
       </div>
     </div>
-    <p style="margin-top:40px">We travel across Cannes: the town centre, the Croisette, La Californie, Palm Beach, La Croix-des-Gardes and Super-Cannes, as well as Le Cannet, Mougins and Vallauris. Your coach brings all the equipment the session needs.</p>
-    <p>For sessions on board or in a villa, see <a href="/yacht-villa-personal-trainer-cannes">yacht and villa personal training</a>. Would you prefer a female coach? Karina coaches clients who prefer it, at the studio and at home.</p>
-  </div>
-</section>
-
-<!-- ===== STAY ===== -->
-<section class="section">
-  <div class="wrap reveal">
-    <span class="eyebrow">Resident or visitor</span>
-    <h2>Living in Cannes, or here for a stay</h2>
-    <p><strong>Living here all year.</strong> A regular programme, built around your goals and your schedule, and adjusted session after session.</p>
-    <p><strong>Here for a week, a month or the season.</strong> You book by the session, with no membership. Your programme starts from your first session and is built around the length of your stay.</p>
+    <p class="apres-grille">Your coach brings all the equipment the session needs.</p>
+    <div class="liens-inline"><a href="/yacht-villa-personal-trainer-cannes" class="btn-ligne">Yacht and villa personal training</a></div>
+    <details class="plus"><summary>Where we travel</summary>
+      <p>We travel across Cannes: the town centre, the Croisette, La Californie, Palm Beach, La Croix-des-Gardes and Super-Cannes, as well as Le Cannet, Mougins and Vallauris.</p>
+    </details>
   </div>
 </section>
 
 <!-- ===== NUTRITION ===== -->
-<section class="section alt">
+<section class="section large" id="nutrition">
   <div class="wrap reveal">
     <span class="eyebrow">Nutrition</span>
     <h2>A tailored nutrition guide</h2>
@@ -613,38 +741,49 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
   </div>
 </section>
 
-<!-- ===== STANDARD ===== -->
-<section class="garanties">
+<!-- ===== REVIEWS ===== -->
+<section class="avis" id="reviews">
+  <span class="eyebrow">Google reviews</span>
+  <h2>What our clients say</h2>
+  <!-- Testimonials: exact text of public Google reviews written in English, unedited. Readable without JavaScript. -->
+  <div class="temoignages" tabindex="0" role="region" aria-label="Client reviews">
+    <figure class="temoignage">
+      <blockquote><p>The best personal trainer I’ve ever had! Extremely professional, knowledgeable, and motivating. He always pushes me to give my best while making sure every exercise is done correctly and safely. I’ve seen a huge difference in my strength, fitness, and overall performance since training with him. Highly recommended to anyone looking for a truly exceptional PT</p></blockquote>
+      <figcaption>Ahmed B. · Google review, visited August 2026</figcaption>
+    </figure>
+    <figure class="temoignage">
+      <blockquote><p>Amazing gym, very clean with great equipment and machines! I took PT sessions with coach Pierre and I’m definitely going to take more sessions when I’m back in Cannes next year.</p></blockquote>
+      <figcaption>Yasmina · Google review, visited August 2026</figcaption>
+    </figure>
+    <figure class="temoignage">
+      <blockquote><p>Great boutique gym with excellent trainers. Pierre is incredibly professional</p></blockquote>
+      <figcaption>Maya S. · Google review, visited September 2026</figcaption>
+    </figure>
+  </div>
+  <script defer async src='https://cdn.trustindex.io/loader.js?50e888177114100e5776d74026a'></script>
+</section>
+
+<!-- ===== HOW IT STARTS ===== -->
+<section class="section alt large" id="start">
   <div class="wrap reveal">
-    <span class="eyebrow">The Le Clos standard</span>
-    <h2>The same standard, every session</h2>
-    <div class="garanties-grid">
-      <div class="garantie-card">
-        <div class="g-num">01</div>
-        <h3>Officially qualified</h3>
-        <p>Every coach holds the official qualifications required to practise in France.</p>
-      </div>
-      <div class="garantie-card">
-        <div class="g-num">02</div>
-        <h3>Vetted by Le Clos</h3>
-        <p>Beyond their qualifications, each coach passes demanding internal tests led by Pierre before working under the Le Clos name.</p>
-      </div>
-      <div class="garantie-card">
-        <div class="g-num">03</div>
-        <h3>Full service</h3>
-        <p>Punctuality, equipment, towels and water: nothing for you to prepare, wherever the session is held.</p>
-      </div>
-      <div class="garantie-card">
-        <div class="g-num">04</div>
-        <h3>Body composition analysis, optional</h3>
-        <p>Muscle mass, body fat, left-right balance, posture: a <a href="/body-composition-analysis-cannes">precision body composition analysis</a>, explained by Pierre. €89, not required to start.</p>
-      </div>
-    </div>
+    <span class="eyebrow">How it starts</span>
+    <h2>A consultation with Pierre</h2>
+    <p>Pierre welcomes you at the studio over tea or coffee. We talk about your goals, your training history, your constraints and any pain or past injury. If you are not in Cannes yet, the consultation takes place by WhatsApp or phone. Complimentary, with no commitment, and a reply the same day.</p>
+    <p>Only in Cannes for a few days? Send us your dates and we can go straight to booking your sessions.</p>
+    <details class="plus"><summary>Your first session, step by step</summary>
+    <p>Most often with Pierre, prepared from your consultation.</p>
+    <ol class="etapes">
+      <li class="etape"><span class="num">01</span><div><h4>We assess how you move</h4><p>Mobility, posture, core strength, stability and, if needed, a cardio test.</p></div></li>
+      <li class="etape"><span class="num">02</span><div><h4>We train at your level</h4><p>A real session, adjusted as we go. The aim is not to exhaust you, but to show you what your body can do.</p></div></li>
+      <li class="etape"><span class="num">03</span><div><h4>We review it together</h4><p>What we observed, your strengths, what to work on and the rhythm we suggest.</p></div></li>
+    </ol>
+    <p style="margin-top:30px">Your sessions then continue with Pierre or a coach from the team, with the same method.</p>
+    </details>
   </div>
 </section>
 
 <!-- ===== QUESTIONS ===== -->
-<section class="section">
+<section class="section large" id="questions">
   <div class="wrap reveal">
     <span class="eyebrow">Before you come</span>
     <h2>Practical questions</h2>
@@ -670,12 +809,21 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
         <p>That is no problem: you book by the session, with no membership, for as long as you are here.</p>
       </details>
       <details>
-        <summary>Can we train at my hotel or outdoors?</summary>
-        <p>Yes. Your coach can come to your hotel, your home, your villa or your yacht, or meet you outdoors, with all the equipment needed.</p>
+        <summary>I am staying at a hotel. Where do we train?</summary>
+        <p>You train at the studio, a few minutes' walk from the Croisette. We do not hold sessions in hotels. If you have a villa, a residence or a yacht, your coach can come to you, or meet you outdoors, with all the equipment needed.</p>
       </details>
       <details>
         <summary>Do you offer nutrition support?</summary>
         <p>Yes. On request, your coach puts together a nutrition guide tailored to your training, your lifestyle and your tastes.</p>
+      </details>
+      <details>
+        <summary>Do you coach residents as well as visitors?</summary>
+        <p><strong>Living here all year.</strong> A regular programme, built around your goals and your schedule, and adjusted session after session.</p>
+        <p><strong>Here for a week, a month or the season.</strong> You book by the session, with no membership. Your programme starts from your first session and is built around the length of your stay.</p>
+      </details>
+      <details>
+        <summary>What is the body composition analysis?</summary>
+        <p>Muscle mass, body fat, left-right balance, posture: a <a href="/body-composition-analysis-cannes">precision body composition analysis</a>, explained by Pierre. €89, not required to start.</p>
       </details>
       <details>
         <summary>How can I pay?</summary>
@@ -683,28 +831,6 @@ footer{padding:80px 0 50px;text-align:center;border-top:1px solid var(--trait)}
       </details>
     </div>
   </div>
-</section>
-
-<!-- ===== REVIEWS ===== -->
-<section class="avis">
-  <span class="eyebrow">Google reviews</span>
-  <h2>What our clients say</h2>
-  <!-- Testimonials: exact text of public Google reviews written in English, unedited. Readable without JavaScript. -->
-  <div class="temoignages">
-    <figure class="temoignage">
-      <blockquote><p>The best personal trainer I’ve ever had! Extremely professional, knowledgeable, and motivating. He always pushes me to give my best while making sure every exercise is done correctly and safely. I’ve seen a huge difference in my strength, fitness, and overall performance since training with him. Highly recommended to anyone looking for a truly exceptional PT</p></blockquote>
-      <figcaption>Ahmed B. · Google review, visited August 2026</figcaption>
-    </figure>
-    <figure class="temoignage">
-      <blockquote><p>Amazing gym, very clean with great equipment and machines! I took PT sessions with coach Pierre and I’m definitely going to take more sessions when I’m back in Cannes next year.</p></blockquote>
-      <figcaption>Yasmina · Google review, visited August 2026</figcaption>
-    </figure>
-    <figure class="temoignage">
-      <blockquote><p>Great boutique gym with excellent trainers. Pierre is incredibly professional</p></blockquote>
-      <figcaption>Maya S. · Google review, visited September 2026</figcaption>
-    </figure>
-  </div>
-  <script defer async src='https://cdn.trustindex.io/loader.js?50e888177114100e5776d74026a'></script>
 </section>
 
 <!-- ===== MAILLAGE INTERNE ===== -->
@@ -769,8 +895,20 @@ window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scr
 
 const io=new IntersectionObserver((entries)=>{
   entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
-},{threshold:0.15});
+},{threshold:0.05});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* Menu */
+const bouton=document.querySelector('.nav-bouton'),menu=document.getElementById('menu');
+function ouvrir(o){menu.classList.toggle('ouvert',o);nav.classList.toggle('menu-ouvert',o);bouton.setAttribute('aria-expanded',o);bouton.textContent=o?'Close':'Menu'}
+bouton.addEventListener('click',()=>ouvrir(!menu.classList.contains('ouvert')));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))ouvrir(false)});
+document.addEventListener('click',e=>{if(!nav.contains(e.target))ouvrir(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('ouvert')){ouvrir(false);bouton.focus()}});
+/* Current section in the menu */
+const rubriques=[...menu.querySelectorAll('a')].map(a=>[a,document.querySelector(a.getAttribute('href'))]);
+const suivi=new IntersectionObserver(es=>{es.forEach(e=>{const r=rubriques.find(x=>x[1]===e.target);if(r){if(e.isIntersecting)r[0].setAttribute('aria-current','true');else r[0].removeAttribute('aria-current')}})},{rootMargin:'-45% 0px -50% 0px'});
+rubriques.forEach(r=>r[1]&&suivi.observe(r[1]));
 </script>
 <script src="/assets/reservation-mobile.js" defer></script>
 <script src="/assets/hero-video.js" defer></script>
